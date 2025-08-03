@@ -1,0 +1,29 @@
+{
+  "expenses": [
+    {
+      "id": 1,
+      "description": "ffffffffffffff test test tst 3 ",
+      "amount": 500,
+      "category": "Eat",
+      "date": "2025-08-03T11:18:16.989Z",
+      "createdAt": "2025-08-03T11:18:16.989Z"
+    },
+    {
+      "id": 2,
+      "description": "trtretrttreter",
+      "amount": 555583.5,
+      "category": "Eat",
+      "date": "2025-08-03T11:50:05.367Z",
+      "createdAt": "2025-08-03T11:50:05.367Z"
+    },
+    {
+      "id": 3,
+      "description": "55555",
+      "amount": 55555,
+      "category": "General",
+      "date": "2025-08-03T11:52:39.853Z",
+      "createdAt": "2025-08-03T11:52:39.853Z"
+    }
+  ],
+  "budgets": []
+}
